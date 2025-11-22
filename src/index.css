@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f2f2f7;
+  /* Prevents rubber-banding on iOS */
+  overscroll-behavior-y: none;
+}
